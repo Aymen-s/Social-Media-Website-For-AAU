@@ -29,7 +29,11 @@ ffffff
 }
 
 .login-signup{
-    font-size: 14px;
+    font-size: 12px;
+    text-decoration:dotted;
+}
+.login-signup-link:hover{
+    text-decoration: underline;
 }
 
 .login-signup-link{
@@ -58,7 +62,7 @@ ffffff
 }
 
 
-.login-email-container{
+.login-username-container{
     display: flex;
     align-items: center;
     border: 1.5px solid black;
@@ -67,12 +71,12 @@ ffffff
     width: 100%;
 }
 
-.login-email{
+.login-username{
     border: none;
     outline: none;
     
 }
-.login-email-icon{
+.login-username-icon{
     margin-right: 5px;
 }
 
@@ -91,6 +95,13 @@ ffffff
 }
 .login-password-icon {
     margin-right: 5px;
+}
+
+.login-error-message{
+    color: red;
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
 }
 
 
@@ -153,11 +164,11 @@ ffffff
     .login-form-header-cap{
         font-size: 20px;
     }
-    .login-email-container, .login-password-container{
+    .login-username-container, .login-password-container{
         padding: 0.5rem 1rem;
     }
 
-    .login-email, .login-password{
+    .login-username, .login-password{
         font-size:20px ;
     }
     .login-btn{
@@ -173,5 +184,12 @@ ffffff
         padding-inline: 30px;
     }
 }
+
+@media screen and (max-width: 410px){
+
+    .login-header-title{
+    font-size: 14px;}
+}    
+
 
 
