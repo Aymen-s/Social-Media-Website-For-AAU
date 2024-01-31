@@ -284,6 +284,15 @@ function Announcement() {
       <div className="announcement-posts">
         {isLoaded ? (
           <div className="nice-spinner"></div>
+        ) : announcements.length === 0 ? (
+          <div className="clubadminpendings-card">
+            <p
+              style={{ textAlign: "center" }}
+              className="clubadminpendings-username"
+            >
+              No announcements
+            </p>
+          </div>
         ) : (
           announcements.map((announcement) => (
             <div key={announcement._id} className="announcement-card">
